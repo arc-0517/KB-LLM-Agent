@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+
+# 환경 변수 (API 키 포함)
+.env
+.env.*
+
+# 교육 자료 (강의 노트북·프롬프트)
+week01_langchain/notebooks/
+week01_langchain/lecture_prompts/
+
+# Node.js
+node_modules/
+dist/
+.cache/
+*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
