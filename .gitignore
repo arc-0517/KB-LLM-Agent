@@ -11,10 +11,14 @@ env/
 # 환경 변수 (API 키 포함)
 .env
 .env.*
+# 단, 예시 파일은 커밋 허용
+!.env.example
 
 # 교육 자료 (강의 노트북·프롬프트)
 week01_langchain/notebooks/
 week01_langchain/lecture_prompts/
+week03_rag/notebooks/
+week03_rag/prompt/
 
 # Node.js
 node_modules/
