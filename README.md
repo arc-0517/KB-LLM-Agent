@@ -1,4 +1,4 @@
-# KB LLM Agent 실습
+# LLM Agent 실습
 
 LangChain · LangGraph 기반 LLM Agent 실습 코드 모음입니다.
 
